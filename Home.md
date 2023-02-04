@@ -10,7 +10,7 @@ Welcome to the ContractorsVR modding wiki!
 
 ## Mod types
 * [Mod Map](https://github.com/swOOnkCS/ContractorsVRModding/wiki/Mod-Map): **Where are we playing?** - Your custom map, with an environment, lighting, ambient sounds, supported standard game modes, spawn points, etc.
-* Loadout mod: **With what are we playing?** - Your custom armor, weapons and gadgets which can be used to play on most original and mod maps.
+* [Mod Loadout](https://github.com/swOOnkCS/ContractorsVRModding/wiki/Mod-Loadout): **With what are we playing?** - Your custom armor, weapons and gadgets which can be used to play on most original and mod maps.
 * Custom Game Mode: **How do I win?** - Make your own game rules. What will score points? When do you win? Where do you respawn? Zombies? Perks?
 
 ## Categories
