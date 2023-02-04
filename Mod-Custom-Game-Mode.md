@@ -1,5 +1,5 @@
 # Basics
-A custom game mode is basically a map, custom game logic and a pre-selected loadout (optional). On the most basic level this means that you can define when a game is won and who (which team) won it.
+A custom game mode is basically a map, custom game logic and a pre-selected loadout (optional). On the most basic level this means that you can define when a game is won and who (which team) won it. The general approach is to make Child-Blueprints of the original assets (CS_GameMode, CS_GameState, CS_Character, etc.) and then override existing functions and add your own logic.
 
 # Requirements
 At the very least you'll need:
