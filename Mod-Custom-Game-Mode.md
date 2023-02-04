@@ -16,3 +16,4 @@ There are no set requirements how you handle the flow of the game, but as a basi
   * You'll find the functions for how the game chooses a spawn for a player here and you can override it.
   * You could put general configuration of your gamemode here, like how many enemies the game will spawn, how many tickets each team gets, etc.
 * GameState: Theoretically the game could go through different phases like Team A attacks, then it switches over to Team B, etc. A GameState reflects the rules, logic and information of one of those states. The current GameState is always accessible from all clients at all times.
+  * Here you can add any logic that handles the flow of the current phase of the game like timers, UI, nametags, spawning of additional actors, etc.
