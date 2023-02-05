@@ -9,3 +9,4 @@ A few important hints regarding these concepts:
 * Depending where you are in the code, different methods are available to check if the code is running on the owning client, the local client or the server (e.g. "Switch Has Authority", "Is Locally Controlled", "Is Running On Player Machine", "Is Running On Dedicated Server", etc.)
 * Actions like "Get Player Controller" that take a "Player Index" will return the local player controller when called with Player Index "0" on a client. But on the server Player Index 0 might be any of the connected Player Controllers.
 * Only the server has access to all Player Controller objects. Clients only have access to their own local Player Controller
+* If an actor or a component is not marked as "Replicates", each client and the server will have their own independent instance of it and changes won't be reflected on other clients or the server.
